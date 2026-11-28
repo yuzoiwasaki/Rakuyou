@@ -1,6 +1,8 @@
 # Rakuyou resume map
 
-Updated 2026-11-28.
+Updated 2026-11-29.
+
+- Gold-family followup: user wants K62 maintained, bishop exchanges avoided, R81 before G32 when rook82. Compare36 d18 K52−197/P44−210 (13cp), old38P34−195 vs quiet alternatives≥63cp worse. Trial add only36P44, book100→101.12ply d18 continuation37P36/38P34/39G47/40P24/41P26/42P94/43L98/44P25/45Px25/46N33/47P24/48B13: K62 retained/no bishop exchange; P44 blocks diagonal even afterP34. Native test confirms B77x22 legal oldline, illegal newline; no blanketP34 ban. LaterP94/P25 separate review concerns.11tests pass/all101legal/load/hit plus scope;16histories/PVs legal. Viewer results/white-gold-keep62/review.html; scripts tools/analysis/white_gold_family_support/keep62/. Pending user shape review, no merge/installed change/strength claim.
 
 - Active experiment/white-gold-formation-family from main5ecd314; separate from defense-preference experiment preserved at3ff03f1. User authorized related exact-position family coverage.4silver-exchange variants +2rook followups compared d18; unrestricted check rejected earlyG32 because R81/P14 alternatives make80cp gap. EdgeG32 premature72/146cp; R81 instead0/16cp. Trialbook94→100:2G72/2R81/2G32, existing94unchanged. Two edge sequences transpose into actualG32 entry (native verified); no wildcard/live eval change.10booktests pass incl all100load/legal/hit and scope.88PV/history checks. Local review results/white-gold-family/review.html, all logs there; report docs/experiments/white-gold-family.md. Fixed32G72/33P46/34G32 +12ply d18 continuation has36K52/38P34/bishop exchange: user shape review pending, no strength claim/adoption. Preserve experiment scripts/report on branch; clean experiment-only artifacts before eventual integration PR. No installed book/main change.
 

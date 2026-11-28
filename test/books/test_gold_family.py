@@ -24,6 +24,27 @@ class GoldFamilyTest(unittest.TestCase):
         finally:
             engine.close()
 
+    def test_pawn44_keeps_bishop_exchange_closed_and_later_moves_searched(self):
+        from test.books.test_operational_shin_book import OperationalBookTest
+        helper = OperationalBookTest()
+        entry = next(e for e in helper.entries()
+                     if e['id']=='white_silver_family_keep62_pawn44')
+        engine = helper.engine(max_ply=64)
+        try:
+            moves = entry['moves']
+            self.assertEqual(engine.choose_move(moves,1,30)[::2],
+                             ('4c4d','dedicated_book'))
+            # Opening P34 alone permits Bx22; P44 first blocks that diagonal.
+            old = moves+['6b5b','5h4g','3c3d']
+            new = moves+['4c4d','3g3f','3c3d']
+            self.assertIn('7g2b+',helper.legal(engine,old))
+            self.assertNotIn('7g2b+',helper.legal(engine,new))
+            for reply in ('3g3f','5h4g'):
+                self.assertEqual(engine.choose_move(moves+['4c4d',reply],1,30)[2],
+                                 'search')
+        finally:
+            engine.close()
+
     def test_rejected_early_gold32_preserves_existing_behavior(self):
         from test.books.test_operational_shin_book import OperationalBookTest
         helper = OperationalBookTest()
