@@ -45,6 +45,23 @@ class GoldFamilyTest(unittest.TestCase):
         finally:
             engine.close()
 
+    def test_knight33_does_not_prescribe_the_following_defense(self):
+        from test.books.test_operational_shin_book import OperationalBookTest
+        helper = OperationalBookTest()
+        entry = next(e for e in helper.entries()
+                     if e['id']=='white_silver_family_knight33_before_pawn24')
+        engine = helper.engine(max_ply=64)
+        try:
+            moves = entry['moves']
+            self.assertEqual(engine.choose_move(moves,1,30)[::2],
+                             ('2a3c','dedicated_book'))
+            for reply in ('9f9e','2g2f'):
+                self.assertIn(reply,helper.legal(engine,moves+['2a3c']))
+                self.assertEqual(engine.choose_move(moves+['2a3c',reply],1,30)[2],
+                                 'search')
+        finally:
+            engine.close()
+
     def test_rejected_early_gold32_preserves_existing_behavior(self):
         from test.books.test_operational_shin_book import OperationalBookTest
         helper = OperationalBookTest()
