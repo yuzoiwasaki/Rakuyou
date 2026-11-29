@@ -1,6 +1,8 @@
 # Rakuyou resume map
 
-Updated 2026-11-29.
+Updated 2026-11-30.
+
+- Latest user reviews main052dc92 Blackgame: avoid11P76/bishopexchange; rightkingS47/G58/R29 earlier thanP56/WhiteB42. Separate branches tested d18.11same-setS38−128/P76−130/P96−202/R26−226. Only11R26then24free→13P66 before15P76, bothbishops retainedthrough35;25K39/33K28 (notK39lock), noP25defenseconstraint. Only11S38then12free→13P76/15Bx33+/16Sx33. Earlyright fromactual19:19P46−54/S67−71/G58−76/P36−83. Specified19P46/21S47/23G58/25P36/27N37/29R29, Whitefree28B42. Same-setforcedcomparisons21S47=P36−44,23G58−60vsS67−47,27N37−84vsP16−89,29R29−53vsP16−55; maxcost13. Then12free→33S67/37P56/39B68/41K59, before41−145. Actual29compareR29−77/P56−88/G58−129; only29R29→33P56/35G58, only29G58doesnotreachR29by41.107nativelegal histories/PVs, alld18, bishops/29formation/no4fold/JSverified. Viewer results/black-opening-priorities/review.html; report same-name.md; tools/analysis/black_opening_priorities/. Book/source unchanged, userreviewpending; candidates11R26 andearlyrightorder.
 
 - PR16 merged; main052dc92 fetched/ff. Next initial-position game completed on fresh isolated main build/book113: BlackShin10/10 vsWhitenormal0/0,2s1thread512MB,no forcedmoves, ShinBookMaxPly50/normal20. Black resign209 (208played), normal wins. Dedicatedhits3S68/7P26/13P66/15B77; NONE of9newentries hit because White6S62/8P74 deviated.11P76searched;27S47/33R29/37G58, King48→61K59;40WhiteP75/42Bx75 then43P15counterattack. Nearbalancedthrough133(before133Black−53), before135−311,151−612; cause/alternativesunverified. All208 nativelegal inclpawn-dropmate/no4fold/JSchecked. Viewer results/main-black-20261129-two-review/game-full.html with11/33/43/133jumpbuttons and per-move beforemove scores; game results/main-black-20261129-two.json, frozenrun/manifest results/main-black-20261129-two/. No strengthclaim/newfix yet. Followup branch experiment/black-low-formation-followup; installed bin/book unchanged. Userreviewnext.
 
