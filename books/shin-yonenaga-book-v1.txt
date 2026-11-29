@@ -208,3 +208,21 @@
 7g7f 5a6b 2h6h 5c5d 3i3h 3a4b 5i4h 4b5c 4h3i 7a7b 6g6f 8c8d 7i7h 8d8e 8h7g 6c6d 6f6e 6d6e 7h6g 7c7d 6g5f 7b6c 5f6e P*6d 6e5f 1c1d 1g1f 8a7c 3i2h 8b8a 6i5h 6a7b 4g4f 4a3b 9g9f | 4c4d
 # white_silver_family_knight33_before_pawn24
 7g7f 5a6b 2h6h 5c5d 3i3h 3a4b 5i4h 4b5c 4h3i 7a7b 6g6f 8c8d 7i7h 8d8e 8h7g 6c6d 6f6e 6d6e 7h6g 7c7d 6g5f 7b6c 5f6e P*6d 6e5f 1c1d 1g1f 8a7c 3i2h 8b8a 6i5h 6a7b 4g4f 4a3b 9g9f 4c4d 3g3f 3c3d 5h4g | 2a3c
+# black_low_formation_rook26
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c | 2h2f
+# black_low_formation_king39
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d | 4h3i
+# black_low_formation_pawn75
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b | 7f7e
+# black_low_formation_rook76_after_pawn94
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b 7f7e 9c9d | 3f7f
+# black_low_formation_knight77_before_bogin
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b 7f7e 9c9d 3f7f 1c1d | 8i7g
+# black_low_formation_pawn56_after_pawn44
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b 7f7e 9c9d 3f7f 1c1d 8i7g 4c4d | 5g5f
+# black_low_formation_silver57
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b 7f7e 9c9d 3f7f 1c1d 8i7g 4c4d 5g5f 6a5b | 6h5g
+# black_low_formation_silver66
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b 7f7e 9c9d 3f7f 1c1d 8i7g 4c4d 5g5f 6a5b 6h5g 5b4c 1g1f 8b7b | 5g6f
+# black_low_formation_rook76_after_silver64
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b 7f7e 5c6d | 3f7f
