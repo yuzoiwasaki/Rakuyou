@@ -1,0 +1,11 @@
+import json,sys,subprocess
+from pathlib import Path
+sys.path.insert(0,str(Path.cwd()))
+from tools.analysis.analyze_positions import Engine
+p=Path('results/black-plan-priority');moves=json.load(open(p/'king39-73.json'))['moves'][:50];pool=['4i5h','4g4f','3f2f','4i4h','4i5i']
+r=subprocess.run(['results/legal-entry-tools/native-test','bin/params.bin'],input=''.join('moves '+' '.join(moves+[m])+'\n' for m in pool),text=True,capture_output=True);assert r.returncode==0,r.stderr
+e=Engine(Path('results/main-black-20261129-one/runtime/bin/match'),1,512,len(pool),True)
+try:a=e.analyze(moves,18,65,searchmoves=pool,stop_after=55,multipv=len(pool))
+finally:e.close()
+(p/'compare51.json').write_text(json.dumps(dict(moves=moves,pool=pool,analysis=a),indent=2)+'\n')
+for c in a['candidates']:print(c['pv'][0],c['score'],c['depth'],' '.join(c['pv'][:7]))
