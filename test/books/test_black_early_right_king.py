@@ -13,19 +13,19 @@ class BlackEarlyRightKingTest(unittest.TestCase):
         return self.entries['black_early_right_king_' + suffix]
 
     def test_reviewed_sequence_precedes_center_pawn_and_returns_to_search(self):
-        end = self.entry('rook29')
+        end = self.entry('gold58')
         moves = end['moves'] + [end['book_move']]
         e = self.helper.engine()
         try:
             for ply, move in [(19, '6h6g'), (21, '3g3f'), (23, '4g4f'),
-                              (25, '2i3g'), (27, '3h4g'), (29, '4i5h'),
-                              (31, '2h2i')]:
+                              (25, '2i3g'), (27, '3h4g'), (29, '2h2i'),
+                              (31, '4i5h')]:
                 self.assertEqual(e.choose_move(moves[:ply-1], 1, 30)[::2],
                                  (move, 'dedicated_book'))
             # P56 has been deferred; bishop, king and later pawn play stay free.
             self.assertNotIn('5g5f', moves)
-            later = moves + ['3c4b']
-            self.assertIn('3c4b', self.helper.legal(e, moves))
+            later = moves + ['3c5a']
+            self.assertIn('3c5a', self.helper.legal(e, moves))
             self.assertIn('5g5f', self.helper.legal(e, later))
             self.assertEqual(e.choose_move(later, 1, 30)[2], 'search')
             # This earlier P74 line does not acquire a new floating-rook rule.
