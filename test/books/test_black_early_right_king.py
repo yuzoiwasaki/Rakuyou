@@ -17,14 +17,15 @@ class BlackEarlyRightKingTest(unittest.TestCase):
         moves = end['moves'] + [end['book_move']]
         e = self.helper.engine()
         try:
-            for ply, move in [(19, '4g4f'), (21, '3h4g'), (23, '4i5h'),
-                              (25, '3g3f'), (27, '2i3g'), (29, '2h2i')]:
+            for ply, move in [(19, '6h6g'), (21, '3g3f'), (23, '4g4f'),
+                              (25, '2i3g'), (27, '3h4g'), (29, '4i5h'),
+                              (31, '2h2i')]:
                 self.assertEqual(e.choose_move(moves[:ply-1], 1, 30)[::2],
                                  (move, 'dedicated_book'))
             # P56 has been deferred; bishop, king and later pawn play stay free.
             self.assertNotIn('5g5f', moves)
-            later = moves + ['5c5d']
-            self.assertIn('5c5d', self.helper.legal(e, moves))
+            later = moves + ['3c4b']
+            self.assertIn('3c4b', self.helper.legal(e, moves))
             self.assertIn('5g5f', self.helper.legal(e, later))
             self.assertEqual(e.choose_move(later, 1, 30)[2], 'search')
             # This earlier P74 line does not acquire a new floating-rook rule.
@@ -35,9 +36,9 @@ class BlackEarlyRightKingTest(unittest.TestCase):
     def test_other_opponent_replies_do_not_force_development(self):
         e = self.helper.engine()
         try:
-            for suffix, reply in [('pawn46', '8e8f'),
+            for suffix, reply in [('silver67', '8e8f'),
                                   ('silver47', '9c9d'),
-                                  ('knight37', '5c5d')]:
+                                  ('knight37', '1c1d')]:
                 entry = self.entry(suffix)
                 position = entry['moves'] + [entry['book_move']]
                 self.assertIn(reply, self.helper.legal(e, position))
