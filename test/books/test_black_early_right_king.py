@@ -47,6 +47,25 @@ class BlackEarlyRightKingTest(unittest.TestCase):
         finally:
             e.close()
 
+    def test_gold58_after_rook_retreat_with_early_edge_pawns(self):
+        entry = self.entry('edge_gold58')
+        self.assertEqual(entry['moves'][-2], '2h2i')
+        e = self.helper.engine()
+        try:
+            self.assertEqual(e.choose_move(entry['moves'], 1, 30)[::2],
+                             ('4i5h', 'dedicated_book'))
+            # P56 remains legal, but the registered choice completes the gold first.
+            self.assertIn('5g5f', self.helper.legal(e, entry['moves']))
+            after = entry['moves'] + ['4i5h', '3c5a']
+            self.assertIn('3c5a', self.helper.legal(e, after[:-1]))
+            self.assertEqual(e.choose_move(after, 1, 30)[2], 'search')
+            # A different White reply after R29 does not force G58 globally.
+            other = entry['moves'][:-1] + ['9c9d']
+            self.assertIn('9c9d', self.helper.legal(e, other[:-1]))
+            self.assertEqual(e.choose_move(other, 1, 30)[2], 'search')
+        finally:
+            e.close()
+
 
 if __name__ == '__main__':
     unittest.main()
