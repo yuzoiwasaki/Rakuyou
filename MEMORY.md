@@ -1,6 +1,8 @@
 # Rakuyou resume map
 
-Updated 2026-11-30.
+Updated 2026-12-01.
+
+- PR17 merged mainc82e321. User asksnextinitialBlackgame+improvement; completed2s1thread512MB Shin10/10vsnormal0/0/book121(50vs20), noforcedmoves. Blackresign117,116played, allnativelegal/no4fold. Oldhits3S68/7P26/13P66/15B77/17S38; NONEof8newentrieshit dueWhite16K42/18K31. Black27R29/29P56/33G58/43S27, notS47. LateBlack87+326/89+40/91−344/95−752, causenotanalysed. Frozenrun/game results/main-black-20261201-one[.json], viewer same-name-review/game-full.html. Aftergame d18same-set27G58−62/P46−69/R29−69/P56−70;29G58−47/P56−50/P46−118. Only27P46then16free→29R29/31S47/33G58/37P56;33formationnativeverified. Only29G58then16free→31P56/45S27, doesn'tdevelopS47.42nativelegalPVhistories/d18/no4fold/JSverified. Comparisonviewer results/black-after-right-king-review/review.html; docs/experiments/black-after-early-right-king.md; tools/analysis/black_after_right_king/. Candidate27P46foruserreview, no book/eval/sourcechanges. PreviousS56insteadB66remainsseparatefuturetask. Branch experiment/black-after-early-right-king; installedbinunchanged.
 
 - PR17 add eighth exact entry after reproduction: user wantsG58 afterR29. Atactual33 after31R29/32S53, same-setd18 G58−142 vsP56−117 (25cp). Only33G58specified then12free:34B51/35P96/36P94/37P65/38N33/39B66/40K22/41N77/42S42/43P56/44S31/45K38. Goldbeforecenterpawn achieved; no fullgameafterthisaddition. Total121(Black69/White52), prior113 unchanged.18booktests pass/no skips;121nativelegal/load/hit plustrialPVs,33formationwithP57verified,JSchecked. Newviewer results/right-king-after-rook29/review/index.html; trialresults sameparent. Original7entryrouteviewer retained. Onlyactual33positionadded, no blanketG58afteranyR29 or earlyedgecoverage claim. PRdescription reflects reproductiongap andthisnarrowfix; userreviews/merges.
 
