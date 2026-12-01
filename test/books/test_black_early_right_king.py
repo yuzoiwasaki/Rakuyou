@@ -29,8 +29,7 @@ class BlackEarlyRightKingTest(unittest.TestCase):
             self.assertIn('5g5f', self.helper.legal(e, later))
             self.assertEqual(e.choose_move(later, 1, 30)[2], 'search')
             # This earlier P74 line does not acquire a new floating-rook rule.
-            self.assertEqual(e.choose_move(moves[:10], 1, 30)[::2],
-                             ('7g7f', 'dedicated_book'))
+            self.assertEqual(e.choose_move(moves[:10], 1, 30)[2], 'search')
         finally:
             e.close()
 

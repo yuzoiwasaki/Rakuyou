@@ -158,8 +158,8 @@
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b | 6g6f
 # black_closed_bishop_bishop77_ply15
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e | 8h7g
-# black_closed_bishop_silver67_ply17
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b | 6h6g
+# black_closed_bishop_silver38_ply17
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b | 3i3h
 # black_closed_bishop_silver47_ply23
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 3i3h 6a5b 3g3f 4c4d 4g4f 1c1d | 3h4g
 # black_closed_bishop_silver67_ply25
@@ -216,21 +216,3 @@
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 6a5b 3i3h 4c4d 6h6g 5c5d 3g3f 5b4c 4g4f 4a3b 2i3g 5a4a 3h4g 4a3a 2h2i 1c1d | 4i5h
 # black_early_right_king_edge_gold58
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 6a5b 3i3h 4c4d 6h6g 5c5d 3g3f 5b4c 4g4f 1c1d 2i3g 4a3b 1g1f 5a4a 3h4g 4a3a 2h2i 6b5c | 4i5h
-# black_bishop33_pawn76_gold32
-5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c | 7g7f
-# black_bishop33_pawn76_pawn74
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c | 7g7f
-# black_right_king_silver67_first_silver38
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b | 3i3h
-# black_right_king_silver67_first_pawn46
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a | 4g4f
-# black_right_king_silver67_first_silver47
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d | 3h4g
-# black_right_king_silver67_first_gold58
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d 3h4g 5b4c | 4i5h
-# black_right_king_silver67_first_pawn36
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d 3h4g 5b4c 4i5h 5c5d | 3g3f
-# black_right_king_silver67_first_knight37
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d 3h4g 5b4c 4i5h 5c5d 3g3f 6b7c | 2i3g
-# black_right_king_silver67_first_rook29
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d 3h4g 5b4c 4i5h 5c5d 3g3f 6b7c 2i3g 3c4b | 2h2i
