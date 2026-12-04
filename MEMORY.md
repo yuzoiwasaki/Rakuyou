@@ -1,6 +1,8 @@
 # Rakuyou resume map
 
-Updated 2026-11-30.
+Updated 2026-12-04.
+
+- PR18 merged174079c. New feature/black-pawn76-right-king adds27 exact Black entries + replaces17S38withS67;135total(Black83/White52),other107unchanged. User now authorizes P76→rightking separately. Two11P76 roots(P74/S62 andG32/P85); three reviewed routes: K31line17S67/19S38/21P46/23S47/25G58/27P36/29N37/31R29 reuses prior d18 trial. K32/S73line19S38/21P36/23N37/25R29/27P46/29S47/31G58 (maxregret81cp at27); premature21P46 allowsP75/P76, forced25G58cost1795 rejected;25P46inN37linecost119 rejected. G32/8fileexchange:13Px86/15P*87/White16Bx88+/17Gx88/19S77/21S38/23P46/25S47/27G58/29P36/31N37/33R29;maxregret65cpG58, otherwise<=24;15P66cost122vsBx33 rejected. Three routes have12freeplies afterformation; G32later45K38, K32attacks7file and39rightS56. No global formation/kinglock/angleexchangeban or strengthclaim.18 maintained tests pass/no skips on isolated current binaries;135nativelegal/load/hit and transpositions/scope;viewer verifiesS47/G58/R29andnativePVs/d18/no4fold/JS. Viewer/results at results/black-pawn76-right-king/review.html, priorroute results/black-silver67-first/early-right.json. No new initial-position fullgame; known-line book reproduction only. bin unchanged. User reviews/merges.
 
 - PR18 scope corrected per user: ONLY remove13 B33-origin hineri entries (4 floating_blocked +9 black_low_formation). No P76 additions, no17S67 replacement, no new rightking entries. P76→rightking is a separate future task; prior analysis remains on experiment/black-after-early-right-king. Book108 (Black56/White52); all retained entries identical to main c82e321. Other floating/hineri routes remain. User reviews/merges.
 

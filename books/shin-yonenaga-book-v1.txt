@@ -158,8 +158,8 @@
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b | 6g6f
 # black_closed_bishop_bishop77_ply15
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e | 8h7g
-# black_closed_bishop_silver38_ply17
-5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b | 3i3h
+# black_closed_bishop_silver67_ply17
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b | 6h6g
 # black_closed_bishop_silver47_ply23
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 3i3h 6a5b 3g3f 4c4d 4g4f 1c1d | 3h4g
 # black_closed_bishop_silver67_ply25
@@ -216,3 +216,57 @@
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 6a5b 3i3h 4c4d 6h6g 5c5d 3g3f 5b4c 4g4f 4a3b 2i3g 5a4a 3h4g 4a3a 2h2i 1c1d | 4i5h
 # black_early_right_king_edge_gold58
 5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 6a5b 3i3h 4c4d 6h6g 5c5d 3g3f 5b4c 4g4f 1c1d 2i3g 4a3b 1g1f 5a4a 3h4g 4a3a 2h2i 6b5c | 4i5h
+# black_pawn76_right_king_pawn74_pawn76
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c | 7g7f
+# black_pawn76_right_king_gold32_pawn76
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c | 7g7f
+# black_pawn76_right_king_king31_silver38
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b | 3i3h
+# black_pawn76_right_king_king31_pawn46
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a | 4g4f
+# black_pawn76_right_king_king31_silver47
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d | 3h4g
+# black_pawn76_right_king_king31_gold58
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d 3h4g 5b4c | 4i5h
+# black_pawn76_right_king_king31_pawn36
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d 3h4g 5b4c 4i5h 5c5d | 3g3f
+# black_pawn76_right_king_king31_knight37
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d 3h4g 5b4c 4i5h 5c5d 3g3f 6b7c | 2i3g
+# black_pawn76_right_king_king31_rook29
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 6a5b 3i3h 4b3a 4g4f 4c4d 3h4g 5b4c 4i5h 5c5d 3g3f 6b7c 2i3g 3c4b | 2h2i
+# black_pawn76_right_king_exchange_capture86
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f | 8g8f
+# black_pawn76_right_king_exchange_drop87
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f | P*8g
+# black_pawn76_right_king_exchange_recapture88
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ | 7h8h
+# black_pawn76_right_king_exchange_silver77
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ 7h8h 8f8b | 6h7g
+# black_pawn76_right_king_exchange_silver38
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ 7h8h 8f8b 6h7g 3a2b | 3i3h
+# black_pawn76_right_king_exchange_pawn46
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ 7h8h 8f8b 6h7g 3a2b 3i3h 2b3c | 4g4f
+# black_pawn76_right_king_exchange_silver47
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ 7h8h 8f8b 6h7g 3a2b 3i3h 2b3c 4g4f 7a6b | 3h4g
+# black_pawn76_right_king_exchange_gold58
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ 7h8h 8f8b 6h7g 3a2b 3i3h 2b3c 4g4f 7a6b 3h4g 6c6d | 4i5h
+# black_pawn76_right_king_exchange_pawn36
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ 7h8h 8f8b 6h7g 3a2b 3i3h 2b3c 4g4f 7a6b 3h4g 6c6d 4i5h 6b6c | 3g3f
+# black_pawn76_right_king_exchange_knight37
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ 7h8h 8f8b 6h7g 3a2b 3i3h 2b3c 4g4f 7a6b 3h4g 6c6d 4i5h 6b6c 3g3f 6a5b | 2i3g
+# black_pawn76_right_king_exchange_rook29
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 7g7f 8e8f 8g8f 8b8f P*8g 3c8h+ 7h8h 8f8b 6h7g 3a2b 3i3h 2b3c 4g4f 7a6b 3h4g 6c6d 4i5h 6b6c 3g3f 6a5b 2i3g 1c1d | 2h2i
+# black_pawn76_right_king_king32_silver38
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 4b3b | 3i3h
+# black_pawn76_right_king_king32_pawn36
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 4b3b 3i3h 6b7c | 3g3f
+# black_pawn76_right_king_king32_knight37
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 4b3b 3i3h 6b7c 3g3f 6a5b | 2i3g
+# black_pawn76_right_king_king32_rook29
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 4b3b 3i3h 6b7c 3g3f 6a5b 2i3g 5c5d | 2h2i
+# black_pawn76_right_king_king32_pawn46
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 4b3b 3i3h 6b7c 3g3f 6a5b 2i3g 5c5d 2h2i 3c4b | 4g4f
+# black_pawn76_right_king_king32_silver47
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 4b3b 3i3h 6b7c 3g3f 6a5b 2i3g 5c5d 2h2i 3c4b 4g4f 7d7e | 3h4g
+# black_pawn76_right_king_king32_gold58
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 7g7f 3a2b 6g6f 8d8e 8h7g 5a4b 6h6g 4b3b 3i3h 6b7c 3g3f 6a5b 2i3g 5c5d 2h2i 3c4b 4g4f 7d7e 3h4g 7c8d | 4i5h
