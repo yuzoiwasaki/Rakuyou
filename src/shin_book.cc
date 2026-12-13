@@ -40,6 +40,7 @@ void ShinBook::ReadFromFile(const std::string& file_name) {
 
   std::string line;
   int line_number = 0;
+  size_t position_count = 0;
   while (std::getline(input, line)) {
     ++line_number;
     if (line.empty() || line[0] == '#') continue;
@@ -60,11 +61,21 @@ void ShinBook::ReadFromFile(const std::string& file_name) {
       if (!position.MoveIsLegal(move)) { valid = false; break; }
       position.MakeMove(move);
     }
-    std::string book_move, extra;
-    if (!valid || !delimiter || !(tokens >> book_move) || (tokens >> extra)
-        || !IsUsiMove(book_move)) {
+    std::string book_move, route_name, extra;
+    if (!valid || !delimiter || !(tokens >> book_move) || !IsUsiMove(book_move)) {
       SYNCED_PRINTF("info string Invalid ShinBookFile line %d\n", line_number);
       continue;
+    }
+    Route route = Route::kUnselected;
+    if (tokens >> route_name) {
+      if (route_name == "right_king") route = Route::kRightKing;
+      else if (route_name == "hineri") route = Route::kHineri;
+      else { valid = false; }
+      if ((tokens >> extra) || position.side_to_move() != kBlack) valid = false;
+      if (!valid) {
+        SYNCED_PRINTF("info string Invalid ShinBookFile line %d\n", line_number);
+        continue;
+      }
     }
     if (!HasMovingPiece(position, book_move)) {
       SYNCED_PRINTF("info string Illegal ShinBookFile line %d\n", line_number);
@@ -76,23 +87,46 @@ void ShinBook::ReadFromFile(const std::string& file_name) {
       continue;
     }
     bool duplicate = false;
+    bool existing_position = false;
     for (const Entry& entry : entries_) {
-      if (entry.position == position) { duplicate = true; break; }
+      if (!(entry.position == position)) continue;
+      existing_position = true;
+      if (entry.route == route || entry.route == Route::kUnselected
+              || route == Route::kUnselected) {
+        duplicate = true;
+        break;
+      }
     }
     if (duplicate) {
       SYNCED_PRINTF("info string Duplicate ShinBookFile line %d\n", line_number);
       continue;
     }
-    entries_.push_back({position, move});
+    entries_.push_back({position, move, route});
+    if (!existing_position) ++position_count;
   }
-  SYNCED_PRINTF("info string ShinBookFile loaded %zu positions\n", entries_.size());
+  SYNCED_PRINTF("info string ShinBookFile loaded %zu positions\n", position_count);
 }
 
-Move ShinBook::Probe(const Position& position) const {
+Move ShinBook::Probe(const Position& position) {
   // Position equality includes the side to move, so Black and White entries
   // can share the format without borrowing the other side's moves.
+  bool right_king = false, hineri = false;
   for (const Entry& entry : entries_) {
-    if (entry.position == position) return entry.move;
+    if (!(entry.position == position)) continue;
+    if (entry.route == Route::kUnselected) return entry.move;
+    right_king |= entry.route == Route::kRightKing;
+    hineri |= entry.route == Route::kHineri;
+  }
+  if (!right_king && !hineri) return kMoveNone;
+  if (selected_route_ == Route::kUnselected) {
+    const bool choose_hineri = right_king && hineri
+        ? std::uniform_int_distribution<int>(0, 1)(random_) == 1 : hineri;
+    selected_route_ = choose_hineri ? Route::kHineri : Route::kRightKing;
+    SYNCED_PRINTF("info string ShinBook route: %s\n",
+                  choose_hineri ? "hineri" : "right_king");
+  }
+  for (const Entry& entry : entries_) {
+    if (entry.position == position && entry.route == selected_route_) return entry.move;
   }
   return kMoveNone;
 }

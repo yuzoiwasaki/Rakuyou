@@ -1,4 +1,4 @@
-"""Keep removed B33 hineri branches outside the operational book."""
+"""Keep unrestored branches and unselected routes outside book play."""
 import unittest
 
 from test.books import test_operational_shin_book as operational
@@ -9,7 +9,7 @@ class BlackBishop33BookRemovalTest(unittest.TestCase):
         self.helper = operational.OperationalBookTest()
         self.entries = {e['id']: e for e in self.helper.entries()}
 
-    def test_removed_bishop33_floating_branches_return_to_search(self):
+    def test_unselected_hineri_and_unrestored_branches_return_to_search(self):
         low = ('5i4h 3c3d 7i6h 8c8d 6i7h 8d8e '
                '2g2f 4a3b 2f2e 2b3c').split()
         blocked = ('5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 7g7f 8e8f '
@@ -22,6 +22,11 @@ class BlackBishop33BookRemovalTest(unittest.TestCase):
                                 '8g8f 8b8f P*8g 8f8b 3i3h 7a6b '
                                 '3d3f 5c5d').split()]
             for moves in positions:
+                self.assertEqual(e.choose_move(moves, 1, 30)[2], 'search')
+            self.helper.select_route(e, 'hineri')
+            self.assertEqual(e.choose_move(positions[-1], 1, 30)[::2],
+                             ('4h3i', 'dedicated_book'))
+            for moves in positions[:2]:
                 self.assertEqual(e.choose_move(moves, 1, 30)[2], 'search')
             # Floating-rook rules from the other opening remain operational.
             entry = self.entries['floating_s42_ply23']
