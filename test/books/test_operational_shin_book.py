@@ -118,7 +118,10 @@ class OperationalBookTest(unittest.TestCase):
                                ('white_silver_exchange_gold32_after_gold47', '3i2h'),
                                ('white_silver_exchange_gold32_after_gold47', '2i3g'),
                                ('white_silver_exchange_pawn44_after_pawn16', '3i2h'),
-                               ('white_silver_exchange_pawn44_after_pawn16', '2i3g')]:
+                               ('white_silver_exchange_pawn44_after_pawn16', '2i3g'),
+                               ('white_silver_exchange_gold32_before_pawn44', '2i3g'),
+                               ('white_silver_exchange_gold32_before_pawn44', '4f4e'),
+                               ('white_silver_exchange_gold32_before_pawn44', '3i2h')]:
                 entry = entries[key]
                 moves = entry['moves'] + [entry['book_move'], reply]
                 self.assertIn(reply, self.legal(e, moves[:-1]))
@@ -159,6 +162,12 @@ class OperationalBookTest(unittest.TestCase):
     def test_transpositions_and_fixed_first_moves(self):
         e = self.engine()
         try:
+            gold = next(x for x in self.entries()
+                        if x['id'] == 'white_silver_exchange_gold32_before_pawn44')
+            transposed = gold['moves'].copy()
+            transposed[2], transposed[4] = transposed[4], transposed[2]
+            self.assertEqual(e.choose_move(transposed, 1, 30)[::2],
+                             ('4a3b', 'dedicated_book'))
             for moves, expected in [([], '5i4h'), (['7g7f'], '5a6b')]:
                 self.assertEqual(e.choose_move(moves, 1, 30)[::2], (expected, 'fixed_opening'))
             for moves, expected in [
