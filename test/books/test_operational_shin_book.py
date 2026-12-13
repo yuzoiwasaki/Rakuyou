@@ -15,7 +15,7 @@ class OperationalBookTest(unittest.TestCase):
     def entries(self):
         return json.loads(builder.SOURCE.read_text())['entries']
 
-    def engine(self, own=True, max_ply=50, shin=True):
+    def engine(self, own=True, max_ply=52, shin=True):
         binary = ROOT / ('bin/release' if shin else 'bin/match')
         if not binary.is_file():
             self.skipTest('make release and make match first')
@@ -213,8 +213,8 @@ class OperationalBookTest(unittest.TestCase):
         entry = max(self.entries(), key=lambda x:len(x['moves']))
         ply = len(entry['moves']) + 1
         self.assertGreater(ply, 20)
-        self.assertLessEqual(ply, 50)
-        for own, limit, expected in [(False,50,'search'), (True,ply-1,'search'),
+        self.assertLessEqual(ply, 52)
+        for own, limit, expected in [(False,52,'search'), (True,ply-1,'search'),
                                      (True,ply,'dedicated_book')]:
             e = self.engine(own=own, max_ply=limit)
             try:
@@ -232,7 +232,7 @@ class OperationalBookTest(unittest.TestCase):
                 line=e.lines.get(timeout=10)
                 lines.append(line)
                 if line=='usiok':break
-            self.assertIn('option name BookMaxPly type spin default 50 min 0 max 50', lines)
+            self.assertIn('option name BookMaxPly type spin default 52 min 0 max 52', lines)
         finally:
             e.close()
 
