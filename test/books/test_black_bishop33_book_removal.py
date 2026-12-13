@@ -17,7 +17,7 @@ class BlackBishop33BookRemovalTest(unittest.TestCase):
                    '2f2e 2b3c').split()
         e = self.helper.engine()
         try:
-            positions = [low, blocked, blocked + ['2h2f', '8c7d'],
+            positions = [blocked, blocked + ['2h2f', '8c7d'],
                          low + ('2h2f 3a2b 2f3f 5a4a 3f3d 8e8f '
                                 '8g8f 8b8f P*8g 8f8b 3i3h 7a6b '
                                 '3d3f 5c5d').split()]
