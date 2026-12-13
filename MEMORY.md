@@ -1,6 +1,8 @@
 # Rakuyou resume map
 
-Updated 2026-11-30.
+Updated 2026-12-13.
+
+- User confirmed all three right-king routes before PR (2026-12-13). Integration feature/black-reviewed-right-king-book from main174079c: add22 exactBlack entries, replace existing17S38withS67;130total(Black78/White52),other107unchanged. K31route through31R29; K32/S73route only19S38/21G58 thensearch; bishop-exchangeroute through33R29 with17Gx88/19S77 andS47/G58. No laterP36/P45/S56forcing inK32route. BookMaxPly/eval/search/binunchanged.18 maintained tests pass/no skips on isolated currentbinaries,all130nativelegal/load/hit/transpositions and3G58replyfallbacks;sourcegeneration/diff pass. No newinitialpositiongame/strengthclaim. AGENTS records userreviewbeforePR. ClosedPR19 remainsclosed; use newreviewedPR. Detailed rejected trials stay on experiment/black-gold58-silver56 and earlier experiment branches. Local accepted-scope viewer results/black-right-king-scope-review/review.html; candidate files matchformalbook. Userreviews/merges,neverautomerge.
 
 - PR18 scope corrected per user: ONLY remove13 B33-origin hineri entries (4 floating_blocked +9 black_low_formation). No P76 additions, no17S67 replacement, no new rightking entries. P76→rightking is a separate future task; prior analysis remains on experiment/black-after-early-right-king. Book108 (Black56/White52); all retained entries identical to main c82e321. Other floating/hineri routes remain. User reviews/merges.
 
