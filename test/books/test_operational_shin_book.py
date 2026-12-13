@@ -15,11 +15,27 @@ class OperationalBookTest(unittest.TestCase):
     def entries(self):
         return json.loads(builder.SOURCE.read_text())['entries']
 
-    def engine(self, own=True, max_ply=52, shin=True):
+    def engine(self, own=True, max_ply=52, shin=True, route='right_king'):
         binary = ROOT / ('bin/release' if shin else 'bin/match')
         if not binary.is_file():
             self.skipTest('make release and make match first')
-        return UsiEngine(binary, shin, own, 1, 64, None, max_ply, builder.OUTPUT)
+        engine = UsiEngine(binary, shin, own, 1, 64, None, max_ply, builder.OUTPUT)
+        try:
+            if shin and own and route is not None:
+                self.select_route(engine, route)
+        except Exception:
+            engine.close()
+            raise
+        return engine
+
+    def select_route(self, engine, route):
+        # A unique midgame entry selects its route without relying on randomness.
+        key = ('black_low_formation_king39' if route == 'hineri'
+               else 'black_pawn76_right_king_exchange_silver38')
+        entry = next(e for e in self.entries() if e['id'] == key)
+        engine.new_game()
+        self.assertEqual(engine.choose_move(entry['moves'], 1, 30)[::2],
+                         (entry['book_move'], 'dedicated_book'))
 
     def legal(self, engine, moves):
         engine.send('position startpos' + (' moves ' + ' '.join(moves) if moves else ''))
@@ -61,10 +77,12 @@ class OperationalBookTest(unittest.TestCase):
                 diagnostics.append(line)
                 if line == 'readyok':
                     break
-            self.assertIn(f'info string ShinBookFile loaded {len(self.entries())} positions', diagnostics)
+            positions = len({tuple(entry['moves']) for entry in self.entries()})
+            self.assertIn(f'info string ShinBookFile loaded {positions} positions', diagnostics)
             self.assertFalse(any('ShinBookFile line' in s or 'Failed to open ShinBookFile' in s
                                  for s in diagnostics))
             for entry in self.entries():
+                self.select_route(e, entry.get('route', 'right_king'))
                 moves = entry['moves']
                 for n, move in enumerate(moves + [entry['book_move']]):
                     self.assertIn(move, self.legal(e, moves[:n]))

@@ -69,7 +69,7 @@ void Thinking::Initialize() {
 }
 
 void Thinking::StartNewGame() {
-  // 現在のところ、特に行う処理はない
+  shin_book_.StartNewGame();
 }
 
 void Thinking::ResetSignals() {

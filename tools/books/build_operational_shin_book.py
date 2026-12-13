@@ -20,20 +20,26 @@ def compile_operational_book(source=SOURCE):
         raise ValueError('Expected startpos source')
     lines = ['# Rakuyou Shin-Yonenaga-Gyoku operational book',
              '# USI moves from startpos | book move']
-    seen, ids = set(), set()
+    seen, ids = {}, set()
     for entry in data['entries']:
         side, moves, move = entry['side'], entry['moves'], entry['book_move']
+        route = entry.get('route')
+        if route is not None and (side != 'black' or route not in ('right_king', 'hineri')):
+            raise ValueError(f"Invalid route: {entry['id']}")
         if side not in ('black', 'white') or not moves:
             raise ValueError('Expected an explicit side and nonempty move sequence')
         if len(moves) % 2 != (side == 'white'):
             raise ValueError(f"Wrong side to move: {entry['id']}")
         if not all(isinstance(m, str) and MOVE.fullmatch(m) for m in moves + [move]):
             raise ValueError(f"Invalid USI move: {entry['id']}")
-        if tuple(moves) in seen or entry['id'] in ids:
+        routes = seen.get(tuple(moves), set())
+        if ((routes and (route is None or None in routes or route in routes))
+                or entry['id'] in ids):
             raise ValueError(f"Duplicate entry: {entry['id']}")
-        seen.add(tuple(moves))
+        seen.setdefault(tuple(moves), set()).add(route)
         ids.add(entry['id'])
-        lines.extend([f"# {entry['id']}", f"{' '.join(moves)} | {move}"])
+        suffix = f' {route}' if route is not None else ''
+        lines.extend([f"# {entry['id']}", f"{' '.join(moves)} | {move}{suffix}"])
     if not seen:
         raise ValueError('Empty book')
     return '\n'.join(lines) + '\n'

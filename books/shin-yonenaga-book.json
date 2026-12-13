@@ -3136,7 +3136,8 @@
         "2f2e",
         "2b3c"
       ],
-      "book_move": "7g7f"
+      "book_move": "7g7f",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_gold32_pawn76",
@@ -3153,7 +3154,8 @@
         "2f2e",
         "2b3c"
       ],
-      "book_move": "7g7f"
+      "book_move": "7g7f",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king31_silver38",
@@ -3178,7 +3180,8 @@
         "6h6g",
         "6a5b"
       ],
-      "book_move": "3i3h"
+      "book_move": "3i3h",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king31_pawn46",
@@ -3205,7 +3208,8 @@
         "3i3h",
         "4b3a"
       ],
-      "book_move": "4g4f"
+      "book_move": "4g4f",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king31_silver47",
@@ -3234,7 +3238,8 @@
         "4g4f",
         "4c4d"
       ],
-      "book_move": "3h4g"
+      "book_move": "3h4g",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king31_gold58",
@@ -3265,7 +3270,8 @@
         "3h4g",
         "5b4c"
       ],
-      "book_move": "4i5h"
+      "book_move": "4i5h",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king31_pawn36",
@@ -3298,7 +3304,8 @@
         "4i5h",
         "5c5d"
       ],
-      "book_move": "3g3f"
+      "book_move": "3g3f",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king31_knight37",
@@ -3333,7 +3340,8 @@
         "3g3f",
         "6b7c"
       ],
-      "book_move": "2i3g"
+      "book_move": "2i3g",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king31_rook29",
@@ -3370,7 +3378,8 @@
         "2i3g",
         "3c4b"
       ],
-      "book_move": "2h2i"
+      "book_move": "2h2i",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_capture86",
@@ -3389,7 +3398,8 @@
         "7g7f",
         "8e8f"
       ],
-      "book_move": "8g8f"
+      "book_move": "8g8f",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_drop87",
@@ -3410,7 +3420,8 @@
         "8g8f",
         "8b8f"
       ],
-      "book_move": "P*8g"
+      "book_move": "P*8g",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_recapture88",
@@ -3433,7 +3444,8 @@
         "P*8g",
         "3c8h+"
       ],
-      "book_move": "7h8h"
+      "book_move": "7h8h",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_silver77",
@@ -3458,7 +3470,8 @@
         "7h8h",
         "8f8b"
       ],
-      "book_move": "6h7g"
+      "book_move": "6h7g",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_silver38",
@@ -3485,7 +3498,8 @@
         "6h7g",
         "3a2b"
       ],
-      "book_move": "3i3h"
+      "book_move": "3i3h",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_pawn46",
@@ -3514,7 +3528,8 @@
         "3i3h",
         "2b3c"
       ],
-      "book_move": "4g4f"
+      "book_move": "4g4f",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_silver47",
@@ -3545,7 +3560,8 @@
         "4g4f",
         "7a6b"
       ],
-      "book_move": "3h4g"
+      "book_move": "3h4g",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_gold58",
@@ -3578,7 +3594,8 @@
         "3h4g",
         "6c6d"
       ],
-      "book_move": "4i5h"
+      "book_move": "4i5h",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_pawn36",
@@ -3613,7 +3630,8 @@
         "4i5h",
         "6b6c"
       ],
-      "book_move": "3g3f"
+      "book_move": "3g3f",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_knight37",
@@ -3650,7 +3668,8 @@
         "3g3f",
         "6a5b"
       ],
-      "book_move": "2i3g"
+      "book_move": "2i3g",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_exchange_rook29",
@@ -3689,7 +3708,8 @@
         "2i3g",
         "1c1d"
       ],
-      "book_move": "2h2i"
+      "book_move": "2h2i",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king32_silver38",
@@ -3714,7 +3734,8 @@
         "6h6g",
         "4b3b"
       ],
-      "book_move": "3i3h"
+      "book_move": "3i3h",
+      "route": "right_king"
     },
     {
       "id": "black_pawn76_right_king_king32_gold58",
@@ -3741,7 +3762,8 @@
         "3i3h",
         "6b7c"
       ],
-      "book_move": "4i5h"
+      "book_move": "4i5h",
+      "route": "right_king"
     },
     {
       "id": "white_silver_exchange_gold32_before_pawn44",
@@ -4052,6 +4074,398 @@
         "P*3f"
       ],
       "book_move": "4c3d"
+    },
+    {
+      "id": "black_low_formation_rook26",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c"
+      ],
+      "book_move": "2h2f",
+      "route": "hineri"
+    },
+    {
+      "id": "black_low_formation_king39",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "3a2b",
+        "2f3f",
+        "5a4a",
+        "3f3d",
+        "8e8f",
+        "8g8f",
+        "8b8f",
+        "P*8g",
+        "8f8b",
+        "3i3h",
+        "7a6b",
+        "3d3f",
+        "5c5d"
+      ],
+      "book_move": "4h3i",
+      "route": "hineri"
+    },
+    {
+      "id": "black_low_formation_pawn75",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "3a2b",
+        "2f3f",
+        "5a4a",
+        "3f3d",
+        "8e8f",
+        "8g8f",
+        "8b8f",
+        "P*8g",
+        "8f8b",
+        "3i3h",
+        "7a6b",
+        "3d3f",
+        "5c5d",
+        "4h3i",
+        "3c4b",
+        "9g9f",
+        "2b3c",
+        "8h9g",
+        "6b5c",
+        "3f8f",
+        "P*8e",
+        "8f3f",
+        "4a3a",
+        "7g7f",
+        "3a2b"
+      ],
+      "book_move": "7f7e",
+      "route": "hineri"
+    },
+    {
+      "id": "black_low_formation_rook76_after_pawn94",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "3a2b",
+        "2f3f",
+        "5a4a",
+        "3f3d",
+        "8e8f",
+        "8g8f",
+        "8b8f",
+        "P*8g",
+        "8f8b",
+        "3i3h",
+        "7a6b",
+        "3d3f",
+        "5c5d",
+        "4h3i",
+        "3c4b",
+        "9g9f",
+        "2b3c",
+        "8h9g",
+        "6b5c",
+        "3f8f",
+        "P*8e",
+        "8f3f",
+        "4a3a",
+        "7g7f",
+        "3a2b",
+        "7f7e",
+        "9c9d"
+      ],
+      "book_move": "3f7f",
+      "route": "hineri"
+    },
+    {
+      "id": "black_low_formation_knight77_before_bogin",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "3a2b",
+        "2f3f",
+        "5a4a",
+        "3f3d",
+        "8e8f",
+        "8g8f",
+        "8b8f",
+        "P*8g",
+        "8f8b",
+        "3i3h",
+        "7a6b",
+        "3d3f",
+        "5c5d",
+        "4h3i",
+        "3c4b",
+        "9g9f",
+        "2b3c",
+        "8h9g",
+        "6b5c",
+        "3f8f",
+        "P*8e",
+        "8f3f",
+        "4a3a",
+        "7g7f",
+        "3a2b",
+        "7f7e",
+        "9c9d",
+        "3f7f",
+        "1c1d"
+      ],
+      "book_move": "8i7g",
+      "route": "hineri"
+    },
+    {
+      "id": "black_low_formation_pawn56_after_pawn44",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "3a2b",
+        "2f3f",
+        "5a4a",
+        "3f3d",
+        "8e8f",
+        "8g8f",
+        "8b8f",
+        "P*8g",
+        "8f8b",
+        "3i3h",
+        "7a6b",
+        "3d3f",
+        "5c5d",
+        "4h3i",
+        "3c4b",
+        "9g9f",
+        "2b3c",
+        "8h9g",
+        "6b5c",
+        "3f8f",
+        "P*8e",
+        "8f3f",
+        "4a3a",
+        "7g7f",
+        "3a2b",
+        "7f7e",
+        "9c9d",
+        "3f7f",
+        "1c1d",
+        "8i7g",
+        "4c4d"
+      ],
+      "book_move": "5g5f",
+      "route": "hineri"
+    },
+    {
+      "id": "black_low_formation_silver57",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "3a2b",
+        "2f3f",
+        "5a4a",
+        "3f3d",
+        "8e8f",
+        "8g8f",
+        "8b8f",
+        "P*8g",
+        "8f8b",
+        "3i3h",
+        "7a6b",
+        "3d3f",
+        "5c5d",
+        "4h3i",
+        "3c4b",
+        "9g9f",
+        "2b3c",
+        "8h9g",
+        "6b5c",
+        "3f8f",
+        "P*8e",
+        "8f3f",
+        "4a3a",
+        "7g7f",
+        "3a2b",
+        "7f7e",
+        "9c9d",
+        "3f7f",
+        "1c1d",
+        "8i7g",
+        "4c4d",
+        "5g5f",
+        "6a5b"
+      ],
+      "book_move": "6h5g",
+      "route": "hineri"
+    },
+    {
+      "id": "black_low_formation_silver66",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "3a2b",
+        "2f3f",
+        "5a4a",
+        "3f3d",
+        "8e8f",
+        "8g8f",
+        "8b8f",
+        "P*8g",
+        "8f8b",
+        "3i3h",
+        "7a6b",
+        "3d3f",
+        "5c5d",
+        "4h3i",
+        "3c4b",
+        "9g9f",
+        "2b3c",
+        "8h9g",
+        "6b5c",
+        "3f8f",
+        "P*8e",
+        "8f3f",
+        "4a3a",
+        "7g7f",
+        "3a2b",
+        "7f7e",
+        "9c9d",
+        "3f7f",
+        "1c1d",
+        "8i7g",
+        "4c4d",
+        "5g5f",
+        "6a5b",
+        "6h5g",
+        "5b4c",
+        "1g1f",
+        "8b7b"
+      ],
+      "book_move": "5g6f",
+      "route": "hineri"
+    },
+    {
+      "id": "black_low_formation_rook76_after_silver64",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "8d8e",
+        "2g2f",
+        "4a3b",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "3a2b",
+        "2f3f",
+        "5a4a",
+        "3f3d",
+        "8e8f",
+        "8g8f",
+        "8b8f",
+        "P*8g",
+        "8f8b",
+        "3i3h",
+        "7a6b",
+        "3d3f",
+        "5c5d",
+        "4h3i",
+        "3c4b",
+        "9g9f",
+        "2b3c",
+        "8h9g",
+        "6b5c",
+        "3f8f",
+        "P*8e",
+        "8f3f",
+        "4a3a",
+        "7g7f",
+        "3a2b",
+        "7f7e",
+        "5c6d"
+      ],
+      "book_move": "3f7f",
+      "route": "hineri"
     }
   ]
 }

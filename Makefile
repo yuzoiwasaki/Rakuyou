@@ -73,6 +73,13 @@ ifeq ($(TARGET),support-chain-test)
  output_file := results/support-chain-tools/native-test
  LDFLAGS += -Wl,-rpath,@loader_path/../../lib/libomp-x86_64/lib
 endif
+ifeq ($(TARGET),shin-book-test)
+ sources := $(filter-out src/main.cc,$(wildcard src/*.cc)) test/analysis/shin_book_routes_native_test.cc
+ CXXFLAGS += -O2 -g3
+ INCLUDES += -Isrc
+ output_file := results/shin-book-tools/native-test
+ LDFLAGS += -Wl,-rpath,@loader_path/../../lib/libomp-x86_64/lib
+endif
 ifeq ($(TARGET),move-feature-recapture-test)
  sources := $(filter-out src/main.cc,$(wildcard src/*.cc)) test/analysis/move_feature_recapture_test.cc
  CXXFLAGS += -O2 -g3
@@ -119,9 +126,9 @@ directories += $(dir $(output_file))
 #
 # 4. Public Targets
 #
-.PHONY: gikou release cluster consultation development match profile test coverage support-chain-test move-feature-recapture-test movepick-terminal-test run-coverage clean scaffold libomp-x86_64
+.PHONY: gikou release cluster consultation development match profile test coverage support-chain-test move-feature-recapture-test movepick-terminal-test shin-book-test run-coverage clean scaffold libomp-x86_64
 
-gikou release cluster consultation development match profile test coverage support-chain-test move-feature-recapture-test movepick-terminal-test:
+gikou release cluster consultation development match profile test coverage support-chain-test move-feature-recapture-test movepick-terminal-test shin-book-test:
 	$(MAKE) TARGET=$@ executable
 
 run-coverage: coverage
