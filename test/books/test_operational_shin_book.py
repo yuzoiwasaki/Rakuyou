@@ -168,6 +168,15 @@ class OperationalBookTest(unittest.TestCase):
             transposed[2], transposed[4] = transposed[4], transposed[2]
             self.assertEqual(e.choose_move(transposed, 1, 30)[::2],
                              ('4a3b', 'dedicated_book'))
+            root = ['7g7f', '5a6b', '2h6h']
+            self.assertEqual(e.choose_move(root, 1, 30)[::2],
+                             ('3a4b', 'dedicated_book'))
+            for reply in ('3i3h', '5i4h', '6g6f'):
+                self.assertEqual(e.choose_move(root + ['3a4b', reply], 1, 30)[::2],
+                                 ('5c5d', 'dedicated_book'))
+            for reply in ('9g9f', '2g2f'):
+                self.assertEqual(e.choose_move(root + ['3a4b', reply], 1, 30)[2],
+                                 'search')
             for moves, expected in [([], '5i4h'), (['7g7f'], '5a6b')]:
                 self.assertEqual(e.choose_move(moves, 1, 30)[::2], (expected, 'fixed_opening'))
             for moves, expected in [
