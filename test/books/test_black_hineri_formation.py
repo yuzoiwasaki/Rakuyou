@@ -14,7 +14,7 @@ class BlackHineriFormationTest(unittest.TestCase):
         try:
             for key, plies in [
                     ('black_hineri_early_exchange_rook26', (7, 11, 13, 15, 17)),
-                    ('black_hineri_pawn74_retreat_rook36', range(11, 22, 2))]:
+                    ('black_hineri_pawn74_capture_pawn34', range(11, 20, 2))]:
                 entry = self.entries[key]
                 moves = entry['moves'] + [entry['book_move']]
                 for ply in plies:
@@ -30,8 +30,8 @@ class BlackHineriFormationTest(unittest.TestCase):
     def test_route_isolation_and_unregistered_continuations(self):
         e = self.helper.engine(route='hineri')
         try:
-            end = self.entries['black_hineri_pawn74_retreat_rook36']
-            for reply in ('4c4d', '5c5d', '1c1d'):
+            end = self.entries['black_hineri_pawn74_capture_pawn34']
+            for reply in ('6a5b', '5c5d', '1c1d'):
                 root = end['moves'] + [end['book_move']]
                 self.assertIn(reply, self.helper.legal(e, root))
                 self.assertEqual(e.choose_move(root + [reply], 1, 30)[2], 'search')

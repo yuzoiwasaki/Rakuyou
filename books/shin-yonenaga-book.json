@@ -4673,34 +4673,6 @@
       ],
       "book_move": "3f3d",
       "route": "hineri"
-    },
-    {
-      "id": "black_hineri_pawn74_retreat_rook36",
-      "side": "black",
-      "moves": [
-        "5i4h",
-        "3c3d",
-        "7i6h",
-        "8c8d",
-        "6i7h",
-        "7a6b",
-        "2g2f",
-        "7c7d",
-        "2f2e",
-        "2b3c",
-        "2h2f",
-        "3a3b",
-        "3i3h",
-        "8d8e",
-        "2f3f",
-        "6b7c",
-        "4h3i",
-        "5a4b",
-        "3f3d",
-        "6a5b"
-      ],
-      "book_move": "3d3f",
-      "route": "hineri"
     }
   ]
 }
