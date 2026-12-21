@@ -29,13 +29,13 @@ class OperationalBookTest(unittest.TestCase):
         return engine
 
     def select_route(self, engine, route):
-        # A unique midgame entry selects its route without relying on randomness.
-        key = ('black_low_formation_king39' if route == 'hineri'
-               else 'black_pawn76_right_king_exchange_silver38')
-        entry = next(e for e in self.entries() if e['id'] == key)
-        engine.new_game()
-        self.assertEqual(engine.choose_move(entry['moves'], 1, 30)[::2],
-                         (entry['book_move'], 'dedicated_book'))
+        # Observe the choice made at game start, before probing any position.
+        for _ in range(100):
+            engine.new_game()
+            chosen = engine.wait_for('info string ShinBook route: ', 30).split()[-1]
+            if chosen == route:
+                return
+        self.fail('Requested route was not drawn in 100 new games')
 
     def legal(self, engine, moves):
         engine.send('position startpos' + (' moves ' + ' '.join(moves) if moves else ''))

@@ -290,3 +290,23 @@
 5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b 7f7e 9c9d 3f7f 1c1d 8i7g 4c4d 5g5f 6a5b 6h5g 5b4c 1g1f 8b7b | 5g6f hineri
 # black_low_formation_rook76_after_silver64
 5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 4a3b 2f2e 2b3c 2h2f 3a2b 2f3f 5a4a 3f3d 8e8f 8g8f 8b8f P*8g 8f8b 3i3h 7a6b 3d3f 5c5d 4h3i 3c4b 9g9f 2b3c 8h9g 6b5c 3f8f P*8e 8f3f 4a3a 7g7f 3a2b 7f7e 5c6d | 3f7f hineri
+# black_early_rook_pawn26_after_pawn85
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e | 2g2f
+# black_hineri_early_exchange_pawn96
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 8e8f 8g8f 8b8f | 9g9f hineri
+# black_hineri_early_exchange_pawn87
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 8e8f 8g8f 8b8f 9g9f 8f8b | P*8g hineri
+# black_hineri_early_exchange_pawn25
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 8e8f 8g8f 8b8f 9g9f 8f8b P*8g 7a7b | 2f2e hineri
+# black_hineri_early_exchange_rook26
+5i4h 3c3d 7i6h 8c8d 6i7h 8d8e 2g2f 8e8f 8g8f 8b8f 9g9f 8f8b P*8g 7a7b 2f2e 2b3c | 2h2f hineri
+# black_hineri_pawn74_rook26
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c | 2h2f hineri
+# black_hineri_pawn74_silver38
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 2h2f 3a3b | 3i3h hineri
+# black_hineri_pawn74_rook36
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 2h2f 3a3b 3i3h 8d8e | 2f3f hineri
+# black_hineri_pawn74_king39
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 2h2f 3a3b 3i3h 8d8e 2f3f 6b7c | 4h3i hineri
+# black_hineri_pawn74_capture_pawn34
+5i4h 3c3d 7i6h 8c8d 6i7h 7a6b 2g2f 7c7d 2f2e 2b3c 2h2f 3a3b 3i3h 8d8e 2f3f 6b7c 4h3i 5a4b | 3f3d hineri

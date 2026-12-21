@@ -66,7 +66,7 @@ void ShinBook::ReadFromFile(const std::string& file_name) {
       SYNCED_PRINTF("info string Invalid ShinBookFile line %d\n", line_number);
       continue;
     }
-    Route route = Route::kUnselected;
+    Route route = Route::kShared;
     if (tokens >> route_name) {
       if (route_name == "right_king") route = Route::kRightKing;
       else if (route_name == "hineri") route = Route::kHineri;
@@ -91,8 +91,8 @@ void ShinBook::ReadFromFile(const std::string& file_name) {
     for (const Entry& entry : entries_) {
       if (!(entry.position == position)) continue;
       existing_position = true;
-      if (entry.route == route || entry.route == Route::kUnselected
-              || route == Route::kUnselected) {
+      if (entry.route == route || entry.route == Route::kShared
+              || route == Route::kShared) {
         duplicate = true;
         break;
       }
@@ -107,26 +107,24 @@ void ShinBook::ReadFromFile(const std::string& file_name) {
   SYNCED_PRINTF("info string ShinBookFile loaded %zu positions\n", position_count);
 }
 
+void ShinBook::DrawRoute() {
+  selected_route_ = std::uniform_int_distribution<int>(0, 1)(random_) == 1
+      ? Route::kHineri : Route::kRightKing;
+}
+
+void ShinBook::StartNewGame() {
+  DrawRoute();
+  SYNCED_PRINTF("info string ShinBook route: %s\n",
+                selected_route_ == Route::kHineri ? "hineri" : "right_king");
+}
+
 Move ShinBook::Probe(const Position& position) {
-  // Position equality includes the side to move, so Black and White entries
-  // can share the format without borrowing the other side's moves.
-  bool right_king = false, hineri = false;
+  // Missing entries fall back to search without changing the game route.
   for (const Entry& entry : entries_) {
-    if (!(entry.position == position)) continue;
-    if (entry.route == Route::kUnselected) return entry.move;
-    right_king |= entry.route == Route::kRightKing;
-    hineri |= entry.route == Route::kHineri;
-  }
-  if (!right_king && !hineri) return kMoveNone;
-  if (selected_route_ == Route::kUnselected) {
-    const bool choose_hineri = right_king && hineri
-        ? std::uniform_int_distribution<int>(0, 1)(random_) == 1 : hineri;
-    selected_route_ = choose_hineri ? Route::kHineri : Route::kRightKing;
-    SYNCED_PRINTF("info string ShinBook route: %s\n",
-                  choose_hineri ? "hineri" : "right_king");
-  }
-  for (const Entry& entry : entries_) {
-    if (entry.position == position && entry.route == selected_route_) return entry.move;
+    if (entry.position == position
+        && (entry.route == Route::kShared || entry.route == selected_route_)) {
+      return entry.move;
+    }
   }
   return kMoveNone;
 }
