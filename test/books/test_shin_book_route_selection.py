@@ -19,9 +19,16 @@ class ShinBookRouteSelectionTest(unittest.TestCase):
         e = self.helper.engine(route=None)
         try:
             e.new_game()
+            route = e.wait_for('info string ShinBook route: ', 30).split()[-1]
+            expected = '2h2f' if route == 'hineri' else '7g7f'
+            other = ('black_pawn76_right_king_exchange_silver38' if route == 'hineri'
+                     else 'black_low_formation_king39')
+            self.assertEqual(e.choose_move(self.entries[other]['moves'], 1, 30)[2],
+                             'search')
             chosen, _, source = e.choose_move(self.root, 1, 30)
             self.assertEqual(source, 'dedicated_book')
             self.assertIn(chosen, ('7g7f', '2h2f'))
+            self.assertEqual(chosen, expected)
             e.send('isready')
             e.wait_for('readyok', 30)
             transposed = self.root.copy()

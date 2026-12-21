@@ -35,15 +35,21 @@ int main(int argc, char** argv) {
   assert(positions[0] == positions[4]);
   ShinBook book(12345), untouched(12345);
   book.ReadFromFile(argv[1]); untouched.ReadFromFile(argv[1]);
+  // A constructor also chooses a route for clients omitting usinewgame.
+  assert(book.Probe(positions[0]) == untouched.Probe(positions[0]));
   int hineri_count = 0;
   for (int game = 0; game < 1000; ++game) {
     book.StartNewGame(); untouched.StartNewGame();
-    // Shared positions must not consume a route selection.
+    // A lone route entry encountered first must not select that route.
+    Move expected_choice = untouched.Probe(positions[0]);
+    const bool hineri = expected_choice.ToSfen() == "2h2f";
+    assert(book.Probe(positions[hineri ? 1 : 2]) == kMoveNone);
+    assert(book.Probe(positions[hineri ? 2 : 1]).ToSfen() == expected[hineri ? 2 : 1]);
+    // Shared positions must not change the route or consume another draw.
     assert(book.Probe(positions[3]).ToSfen() == expected[3]);
     Move choice = book.Probe(positions[0]);
-    assert(choice == untouched.Probe(positions[0]));
+    assert(choice == expected_choice);
     assert(choice.ToSfen() == "2h2f" || choice.ToSfen() == "7g7f");
-    const bool hineri = choice.ToSfen() == "2h2f";
     hineri_count += hineri;
     if (game == 0) book.ReadFromFile(argv[1]);  // isready must not reroll.
     for (int repeat = 0; repeat < 3; ++repeat) {
@@ -56,11 +62,5 @@ int main(int argc, char** argv) {
   }
   // Fixed seed keeps this distribution check reproducible.
   assert(hineri_count > 400 && hineri_count < 600);
-  book.StartNewGame();
-  assert(book.Probe(positions[2]).ToSfen() == expected[2]);
-  assert(book.Probe(positions[0]).ToSfen() == "2h2f");
-  book.StartNewGame();
-  assert(book.Probe(positions[1]).ToSfen() == expected[1]);
-  assert(book.Probe(positions[0]).ToSfen() == "7g7f");
   std::cout << "PASS 1000 games, hineri=" << hineri_count << '\n';
 }
