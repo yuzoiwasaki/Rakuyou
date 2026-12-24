@@ -13,6 +13,11 @@ class BlackHineriFormationTest(unittest.TestCase):
         e = self.helper.engine(route='hineri')
         try:
             for key, plies in [
+                    ('black_low_formation_rook26_after_silver42_exchange', (11, 13, 19)),
+                    ('black_low_formation_rook26_after_silver42_king41', range(11, 16, 2)),
+                    ('black_low_formation_pawn76_after_bishop42', range(11, 18, 2)),
+                    ('black_low_formation_pawn76_after_pawn44', range(11, 18, 2)),
+                    ('black_low_formation_pawn76_after_capture', range(11, 24, 2)),
                     ('black_hineri_early_exchange_rook26', (7, 11, 13, 15, 17)),
                     ('black_hineri_pawn74_capture_pawn34', range(11, 20, 2))]:
                 entry = self.entries[key]
@@ -24,6 +29,25 @@ class BlackHineriFormationTest(unittest.TestCase):
                 transposed[1], transposed[3] = transposed[3], transposed[1]
                 self.assertEqual(e.choose_move(transposed, 1, 30)[::2],
                                  (entry['book_move'], 'dedicated_book'))
+        finally:
+            e.close()
+
+    def test_early_king_scope(self):
+        e = self.helper.engine(route='hineri')
+        try:
+            fork = self.entries['black_low_formation_silver38']['moves']
+            for reply in ('3a2b', '7a6b', '3a4b'):
+                moves = fork + ['3i3h', reply]
+                self.assertEqual(e.choose_move(moves, 1, 30)[::2],
+                                 ('4h3i', 'dedicated_book'))
+            for continuation in ('3i3h 8e8f', '3i3h 3a2b 4h3i 8e8f',
+                                 '3i3h 7a6b 4h3i 5a4a 2h2f 4c4d 7g7f 5c5d'):
+                moves = fork + continuation.split()
+                self.assertIn(moves[-1], self.helper.legal(e, moves[:-1]))
+                self.assertEqual(e.choose_move(moves, 1, 30)[2], 'search')
+            self.helper.select_route(e, 'right_king')
+            self.assertEqual(e.choose_move(fork + ['3i3h', '3a2b'], 1, 30)[2],
+                             'search')
         finally:
             e.close()
 

@@ -13,21 +13,21 @@ class ShinBookRouteSelectionTest(unittest.TestCase):
     def setUp(self):
         self.helper = operational.OperationalBookTest()
         self.entries = {e['id']: e for e in self.helper.entries()}
-        self.root = self.entries['black_low_formation_rook26']['moves']
+        self.root = self.entries['black_low_formation_silver38']['moves']
 
     def test_usi_game_selection_reload_and_fallback(self):
         e = self.helper.engine(route=None)
         try:
             e.new_game()
             route = e.wait_for('info string ShinBook route: ', 30).split()[-1]
-            expected = '2h2f' if route == 'hineri' else '7g7f'
+            expected = '3i3h' if route == 'hineri' else '7g7f'
             other = ('black_pawn76_right_king_exchange_silver38' if route == 'hineri'
                      else 'black_low_formation_king39')
             self.assertEqual(e.choose_move(self.entries[other]['moves'], 1, 30)[2],
                              'search')
             chosen, _, source = e.choose_move(self.root, 1, 30)
             self.assertEqual(source, 'dedicated_book')
-            self.assertIn(chosen, ('7g7f', '2h2f'))
+            self.assertIn(chosen, ('7g7f', '3i3h'))
             self.assertEqual(chosen, expected)
             e.send('isready')
             e.wait_for('readyok', 30)
@@ -37,7 +37,7 @@ class ShinBookRouteSelectionTest(unittest.TestCase):
                 self.assertEqual(e.choose_move(moves, 1, 30)[::2],
                                  (chosen, 'dedicated_book'))
             for route, expected, other in [
-                    ('hineri', '2h2f', 'black_pawn76_right_king_exchange_silver38'),
+                    ('hineri', '3i3h', 'black_pawn76_right_king_exchange_silver38'),
                     ('right_king', '7g7f', 'black_low_formation_king39')]:
                 self.helper.select_route(e, route)
                 self.assertEqual(e.choose_move(self.root, 1, 30)[::2],
@@ -46,7 +46,7 @@ class ShinBookRouteSelectionTest(unittest.TestCase):
                                  'search')
             # A fresh game can still enter either route, without forcing a switch.
             e.new_game()
-            self.assertIn(e.choose_move(self.root, 1, 30)[0], ('7g7f', '2h2f'))
+            self.assertIn(e.choose_move(self.root, 1, 30)[0], ('7g7f', '3i3h'))
         finally:
             e.close()
         for own, limit in ((False, 52), (True, 10)):
