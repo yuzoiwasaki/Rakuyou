@@ -32,6 +32,26 @@ class BlackHineriFormationTest(unittest.TestCase):
         finally:
             e.close()
 
+    def test_pawn56_leaves_silver_development_to_search(self):
+        e = self.helper.engine(route='hineri')
+        try:
+            moves = self.entries['black_hineri_pawn74_pawn56']['moves']
+            self.assertEqual(len(moves), 28)
+            transposed = moves.copy()
+            transposed[1], transposed[3] = transposed[3], transposed[1]
+            for line in (moves, transposed):
+                self.assertEqual(e.choose_move(line, 1, 30)[::2],
+                                 ('5g5f', 'dedicated_book'))
+            for reply in ('4c4d', '7c6d', '4b3a'):
+                line = moves + ['5g5f', reply]
+                self.assertIn(reply, self.helper.legal(e, line[:-1]))
+                self.assertIn('6h5g', self.helper.legal(e, line))
+                self.assertEqual(e.choose_move(line, 1, 30)[2], 'search')
+            self.helper.select_route(e, 'right_king')
+            self.assertEqual(e.choose_move(moves, 1, 30)[2], 'search')
+        finally:
+            e.close()
+
     def test_early_king_scope(self):
         e = self.helper.engine(route='hineri')
         try:
