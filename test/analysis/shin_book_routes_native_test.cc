@@ -42,14 +42,14 @@ int main(int argc, char** argv) {
     book.StartNewGame(); untouched.StartNewGame();
     // A lone route entry encountered first must not select that route.
     Move expected_choice = untouched.Probe(positions[0]);
-    const bool hineri = expected_choice.ToSfen() == "2h2f";
+    const bool hineri = expected_choice.ToSfen() == "3i3h";
     assert(book.Probe(positions[hineri ? 1 : 2]) == kMoveNone);
     assert(book.Probe(positions[hineri ? 2 : 1]).ToSfen() == expected[hineri ? 2 : 1]);
     // Shared positions must not change the route or consume another draw.
     assert(book.Probe(positions[3]).ToSfen() == expected[3]);
     Move choice = book.Probe(positions[0]);
     assert(choice == expected_choice);
-    assert(choice.ToSfen() == "2h2f" || choice.ToSfen() == "7g7f");
+    assert(choice.ToSfen() == "3i3h" || choice.ToSfen() == "7g7f");
     hineri_count += hineri;
     if (game == 0) book.ReadFromFile(argv[1]);  // isready must not reroll.
     for (int repeat = 0; repeat < 3; ++repeat) {
