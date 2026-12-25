@@ -32,6 +32,22 @@ class BlackHineriFormationTest(unittest.TestCase):
         finally:
             e.close()
 
+    def test_silver38_after_silver73_rejoins_king39(self):
+        e = self.helper.engine(route='hineri')
+        try:
+            root = self.entries['black_hineri_pawn74_rook26']['moves']
+            moves = root + ['2h2f', '6b7c']
+            self.assertEqual(e.choose_move(moves, 1, 30)[::2],
+                             ('3i3h', 'dedicated_book'))
+            line = moves + ['3i3h', '3a3b']
+            self.assertEqual(e.choose_move(line, 1, 30)[2], 'search')
+            self.assertEqual(e.choose_move(line + ['2f3f', '8d8e'], 1, 30)[::2],
+                             ('4h3i', 'dedicated_book'))
+            self.helper.select_route(e, 'right_king')
+            self.assertEqual(e.choose_move(moves, 1, 30)[2], 'search')
+        finally:
+            e.close()
+
     def test_pawn56_leaves_silver_development_to_search(self):
         e = self.helper.engine(route='hineri')
         try:

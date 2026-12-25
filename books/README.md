@@ -1,7 +1,7 @@
 # 新米長玉定跡
 
 使用する定跡は [shin-yonenaga-book-v1.txt](shin-yonenaga-book-v1.txt) の1つです。
-先手110局面・後手58局面に、計170候補手を収録しています。
+先手111局面・後手58局面に、計171候補手を収録しています。
 生成元は [shin-yonenaga-book.json](shin-yonenaga-book.json) です。
 
 ## 使用設定

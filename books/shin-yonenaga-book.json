@@ -5039,6 +5039,26 @@
       ],
       "book_move": "5g5f",
       "route": "hineri"
+    },
+    {
+      "id": "black_hineri_pawn74_silver38_after_silver73",
+      "side": "black",
+      "moves": [
+        "5i4h",
+        "3c3d",
+        "7i6h",
+        "8c8d",
+        "6i7h",
+        "7a6b",
+        "2g2f",
+        "7c7d",
+        "2f2e",
+        "2b3c",
+        "2h2f",
+        "6b7c"
+      ],
+      "book_move": "3i3h",
+      "route": "hineri"
     }
   ]
 }
