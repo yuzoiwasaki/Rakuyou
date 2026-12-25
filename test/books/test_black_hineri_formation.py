@@ -32,19 +32,23 @@ class BlackHineriFormationTest(unittest.TestCase):
         finally:
             e.close()
 
-    def test_silver38_after_silver73_rejoins_king39(self):
+    def test_silver38_rejoins_king39(self):
         e = self.helper.engine(route='hineri')
         try:
             root = self.entries['black_hineri_pawn74_rook26']['moves']
-            moves = root + ['2h2f', '6b7c']
-            self.assertEqual(e.choose_move(moves, 1, 30)[::2],
-                             ('3i3h', 'dedicated_book'))
-            line = moves + ['3i3h', '3a3b']
-            self.assertEqual(e.choose_move(line, 1, 30)[2], 'search')
-            self.assertEqual(e.choose_move(line + ['2f3f', '8d8e'], 1, 30)[::2],
-                             ('4h3i', 'dedicated_book'))
+            for first, second, last in [('6b7c', '3a3b', '8d8e'),
+                                        ('8d8e', '6b7c', '3a3b')]:
+                moves = root + ['2h2f', first]
+                self.assertEqual(e.choose_move(moves, 1, 30)[::2],
+                                 ('3i3h', 'dedicated_book'))
+                line = moves + ['3i3h', second]
+                self.assertEqual(e.choose_move(line, 1, 30)[2], 'search')
+                self.assertEqual(e.choose_move(line + ['2f3f', last], 1, 30)[::2],
+                                 ('4h3i', 'dedicated_book'))
             self.helper.select_route(e, 'right_king')
-            self.assertEqual(e.choose_move(moves, 1, 30)[2], 'search')
+            for reply in ('6b7c', '8d8e'):
+                moves = root + ['2h2f', reply]
+                self.assertEqual(e.choose_move(moves, 1, 30)[2], 'search')
         finally:
             e.close()
 
