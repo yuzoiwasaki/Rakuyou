@@ -1,5 +1,7 @@
 # Rakuyou resume map
 
+- feature/hineri-silver38-after-pawn85 from b605186 adds only 13S38 after 12P85 in the P74 hineri line (172 moves). Both trials reached the existing 17K39 entry. Ply 27 remains searched. All 27 book tests pass. Open results/hineri-s38-after-p85/review.html.
+
 - feature/hineri-silver38-after-silver73 from 8563eb8. Add only 13S38 after 12S73 in the P74 hineri branch (171 moves). All 27 book tests pass. Trial from ply12: 13S38 book, 15R36 search, 17K39 existing book, 35P75 search. Open results/hineri-s38-after-s73/review.html. Original game in results/hineri-game-20261225/.
 
 - feature/hineri-pawn56-before-left-silver from 0acde17 adds only 29P56 in the reviewed P74 hineri position, 170 moves. All 26 book tests pass. From ply28, book P56 then 12 searched plies at depth18 including 31S57/33S46/37K28. Open results/hineri-pawn56-only/review.html. Original game in results/main-hineri-after-pr26/. Review K28 separately.
