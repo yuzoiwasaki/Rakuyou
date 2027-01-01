@@ -1,5 +1,7 @@
 # Rakuyou resume map
 
+- feature/hineri-rook26-after-silver72 from 7459b74 adds only 13R26 after 12S72 in the reviewed low formation. 173 moves, 27 book tests pass. Depth18 through 35 from ply12: 14P64 led to 17K39 and 33R76, specified 14P14 to 29R86 and bishop exchange. Open results/hineri-r26-after-s72/review.html. Review 25S27 separately.
+
 - feature/hineri-silver38-after-pawn85 from b605186 adds only 13S38 after 12P85 in the P74 hineri line (172 moves). Both trials reached the existing 17K39 entry. Ply 27 remains searched. All 27 book tests pass. Open results/hineri-s38-after-p85/review.html.
 
 - feature/hineri-silver38-after-silver73 from 8563eb8. Add only 13S38 after 12S73 in the P74 hineri branch (171 moves). All 27 book tests pass. Trial from ply12: 13S38 book, 15R36 search, 17K39 existing book, 35P75 search. Open results/hineri-s38-after-s73/review.html. Original game in results/hineri-game-20261225/.

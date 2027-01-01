@@ -13,6 +13,7 @@ class BlackHineriFormationTest(unittest.TestCase):
         e = self.helper.engine(route='hineri')
         try:
             for key, plies in [
+                    ('black_low_formation_rook26_after_silver72', (11, 13)),
                     ('black_low_formation_rook26_after_silver42_exchange', (11, 13, 19)),
                     ('black_low_formation_rook26_after_silver42_king41', range(11, 16, 2)),
                     ('black_low_formation_pawn76_after_bishop42', range(11, 18, 2)),
@@ -76,6 +77,13 @@ class BlackHineriFormationTest(unittest.TestCase):
         e = self.helper.engine(route='hineri')
         try:
             fork = self.entries['black_low_formation_silver38']['moves']
+            after_silver72 = fork + ['3i3h', '7a7b']
+            self.assertEqual(e.choose_move(after_silver72, 1, 30)[::2],
+                             ('2h2f', 'dedicated_book'))
+            for reply in ('6c6d', '1c1d'):
+                line = after_silver72 + ['2h2f', reply]
+                self.assertIn(reply, self.helper.legal(e, line[:-1]))
+                self.assertEqual(e.choose_move(line, 1, 30)[2], 'search')
             for reply in ('3a2b', '7a6b', '3a4b'):
                 moves = fork + ['3i3h', reply]
                 self.assertEqual(e.choose_move(moves, 1, 30)[::2],
@@ -86,6 +94,7 @@ class BlackHineriFormationTest(unittest.TestCase):
                 self.assertIn(moves[-1], self.helper.legal(e, moves[:-1]))
                 self.assertEqual(e.choose_move(moves, 1, 30)[2], 'search')
             self.helper.select_route(e, 'right_king')
+            self.assertEqual(e.choose_move(after_silver72, 1, 30)[2], 'search')
             self.assertEqual(e.choose_move(fork + ['3i3h', '3a2b'], 1, 30)[2],
                              'search')
         finally:
